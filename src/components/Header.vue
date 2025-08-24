@@ -22,13 +22,13 @@
 header {
   width: calc(100% - 160px);
   height: 100px;
-  min-width: 1116px;
   padding: 0 80px;
 
   display: flex;
   justify-content: space-between;
   align-items: center;
 
+  background-color: #f9f9f9;
   border-bottom: 1px solid #0d0d0d;
 }
 
