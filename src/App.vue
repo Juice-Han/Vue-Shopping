@@ -23,5 +23,6 @@ body {
   /* 데스크탑 기준 */
   min-width: 992px;
   background-color: #f2f2f2;
+  font-family: 'Inter', sans-serif;
 }
 </style>
