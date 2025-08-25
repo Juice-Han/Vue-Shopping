@@ -23,6 +23,7 @@ import { RouterView, RouterLink } from 'vue-router';
   text-align: center;
   border-bottom: 1px solid #0d0d0d;
   font-weight: bold;
+  font-size: 20px;
 }
 
 .navbar a {
