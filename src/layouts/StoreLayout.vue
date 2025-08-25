@@ -7,7 +7,9 @@ import { RouterView, RouterLink } from 'vue-router';
     <RouterLink to="/store/bottoms">하의</RouterLink>
     <RouterLink to="/store/accessories">악세서리</RouterLink>
   </div>
-  <RouterView />
+  <div class="main">
+    <RouterView />
+  </div>
 </template>
 
 <style scoped>
@@ -24,10 +26,16 @@ import { RouterView, RouterLink } from 'vue-router';
   border-bottom: 1px solid #0d0d0d;
   font-weight: bold;
   font-size: 20px;
+  background-color: #f9f9f9;
 }
 
 .navbar a {
   text-decoration: none;
   color: #272c3b;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
 }
 </style>

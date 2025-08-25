@@ -23,7 +23,7 @@
 
 <style scoped>
 header {
-  width: calc(100% - 160px);
+  width: 100%;
   height: 100px;
   padding: 0 80px;
 
