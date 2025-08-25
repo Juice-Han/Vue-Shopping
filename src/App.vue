@@ -1,6 +1,5 @@
 <script setup>
 import DefaultLayout from './layouts/DefaultLayout.vue';
-import HomeView from './views/HomeView.vue';
 import { RouterLink, RouterView } from 'vue-router';
 </script>
 
@@ -12,6 +11,8 @@ import { RouterLink, RouterView } from 'vue-router';
 
 <style>
 body {
+  margin: 0;
+  
   /* 데스크탑 기준 */
   min-width: 992px;
   background-color: #f2f2f2;
