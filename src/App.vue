@@ -1,11 +1,12 @@
 <script setup>
 import DefaultLayout from './layouts/DefaultLayout.vue';
 import HomeView from './views/HomeView.vue';
+import { RouterLink, RouterView } from 'vue-router';
 </script>
 
 <template>
   <DefaultLayout>
-    <HomeView />
+    <RouterView />
   </DefaultLayout>
 </template>
 
