@@ -1,8 +1,11 @@
+<script setup>
+  import { RouterLink } from 'vue-router';
+</script>
 <template>
   <header>
     <div></div>
     <div class="header__title">
-      <p>Juicehan Shop</p>
+      <RouterLink to="/">Juicehan Shop</RouterLink>
     </div>
     <div class="header__icon-wrapper">
       <span class="material-symbols-outlined">
@@ -34,7 +37,15 @@ header {
 
 .header__title {
   width: 300px;
+  
   text-align: center;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.header__title a {
+  text-decoration: none;
+  color: #d90416;
 }
 
 header div:nth-child(1) {
@@ -43,12 +54,6 @@ header div:nth-child(1) {
 
 header div:nth-child(3) {
   flex-basis: 200px;
-}
-
-.header__title {
-  font-size: 40px;
-  font-weight: bold;
-  color: #d90416;
 }
 
 .header__icon-wrapper {
